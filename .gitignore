@@ -1,20 +1,14 @@
-# Byte-compiled / optimized / DLL files
+# Git ignore
 __pycache__/
 *.py[cod]
 *$py.class
 
-# C extensions
-*.so
-
-# Distribution / packaging
+# Distribution
 .Python
 build/
 develop-eggs/
 dist/
-downloads/
 eggs/
-.eggs/
-lib/
 lib64/
 parts/
 sdist/
@@ -24,27 +18,27 @@ wheels/
 .installed.cfg
 *.egg
 
-# Unit test / coverage reports
+# Unit test
 htmlcov/
 .tox/
 .nox/
-.coverage
-.coverage.*
-.cache
+.npm/
+.cache/
 nosetests.xml
 coverage.xml
 *.cover
 *.py,cover
 .hypothesis/
-.pytest_cache/
+.py
+test_cache/
 
 # Environments
 .env
-.venv
-env/
+.venv/
 venv/
 ENV/
 env.bak/
+venv.bak/
 venv.bak/
 
 # IDEs
@@ -64,3 +58,8 @@ results.txt
 results.json
 targets.txt
 scan_results/
+
+# Node.js
+node_modules/
+package-lock.json
+npm-debug.log*
